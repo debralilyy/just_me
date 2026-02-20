@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You 🤍</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fcefee, #e4d0ff);
+            font-family: 'Georgia', serif;
+            overflow: hidden;
+        }
+
+        .card {
+            background: white;
+            padding: 50px;
+            max-width: 500px;
+            border-radius: 25px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+            text-align: center;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        h1 {
+            color: #9c4f60;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 30px;
+            background: #b56576;
+            color: white;
+            cursor: pointer;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px #b56576;
+        }
+
+        .final-message {
+            margin-top: 20px;
+            opacity: 0;
+            transition: opacity 2s ease;
+            color: #b56576;
+            font-size: 19px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            color: rgba(181, 101, 118, 0.3);
+            font-size: 20px;
+            animation: rise 10s linear infinite;
+        }
+
+        @keyframes rise {
+            0% {
+                transform: translateY(100vh);
+                opacity: 0;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-10vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="WhatsApp Audio 2026-02-20 at 11.20.06 PM.mpeg" type="audio/mpeg">
+    </audio>
+
+    <div class="card">
+        <h1>For You, LILY 🤍</h1>
+
+        <p>
+            Thank you for always believing in you,
+            for encouraging you,
+            and for supporting you in ways you may not even realize.
+        </p>
+
+        <p>
+            Hoping to always see you happy, and always smiling.
+        </p>
+
+        <button onclick="startExperience()">Click here</button>
+
+        <div id="message" class="final-message">
+            I’m truly grateful for you… more than you know ❤️
+        </div>
+    </div>
+
+    <!-- Floating hearts -->
+    <div class="heart" style="left:10%;">❤</div>
+    <div class="heart" style="left:30%; animation-delay:2s;">❤</div>
+    <div class="heart" style="left:50%; animation-delay:4s;">❤</div>
+    <div class="heart" style="left:70%; animation-delay:6s;">❤</div>
+    <div class="heart" style="left:90%; animation-delay:8s;">❤</div>
+
+    <script>
+        function startExperience() {
+            document.getElementById("message").style.opacity = "1";
+            document.getElementById("bgMusic").play();
+        }
+    </script>
+
+</body>
+</html>
